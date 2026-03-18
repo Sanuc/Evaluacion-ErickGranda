@@ -1,0 +1,13 @@
+#TEST
+# Respuestas sobre Markdown
+
+## ¿Qué es un archivo Markdown y para qué sirve?
+
+Un archivo Markdown es un tipo de archivo de texto que utiliza una sintaxis sencilla para dar formato al contenido, como títulos, listas, enlaces y texto en negrita o cursiva. Sirve para crear documentos organizados y fáciles de leer, especialmente en plataformas como GitHub.
+
+## ¿Cuál es el propósito del archivo README.md en un repositorio?
+
+*El archivo README.md sirve como una presentación del proyecto, donde se explica qué es, cómo funciona, cómo usarlo y cualquier información importante para otros usuarios o desarrolladores.*
+
+## Sintaxis de Markdown
+
